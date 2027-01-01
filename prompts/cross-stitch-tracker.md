@@ -39,6 +39,15 @@ A large piece takes a year or more. Without marks you compare cloth and chart sq
 5. Export the chart and its marks as a color PDF, free or paid.
    - Why: The project outlasts the subscription (7 of 94 low reviews). One piece runs through several yearly payments. If you stop paying, your chart is locked.
 
+## Something to share
+
+Stitch progress film. The empty pattern fills with stitches day by day while the date runs along. Stitchers post the ten seconds in their craft groups.
+
+- Free: One square film, with the app’s name small at the edge.
+- Paid: Tall and wide films in your own colors, without the name.
+
+Build this last. It uses only what is already in the app. The app fills it in, and one tap opens the share sheet. Show the finished paid version before anybody pays. Give it the care of a poster: large type, two or three colors, exact alignment. Save it as an image, a PDF or a video, whichever fits.
+
 ## What takes the most time
 
 Charts that run over 80 pages with overlapping rows. Collect twenty PDFs before you start, and keep 100,000 squares smooth.
@@ -69,6 +78,10 @@ Do not build the payment yet. Leave everything open, and keep in one place which
 ## Name and design
 
 The new app needs its own name, icon and design. Choose a working name and make a simple icon. Do not take names, logos, texts or pictures from the apps mentioned here. They only explain what people miss today.
+
+## Notes for App Review
+
+If the app goes into the App Store, also write app-review.md, in English and at most 150 words. Say what the app does and for whom. Name three things it does that the apps above do not, and the screen where each one is. List only what works. I paste it into the review notes.
 
 ## Before you say it is done
 

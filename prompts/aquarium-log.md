@@ -39,6 +39,15 @@ Aquarium Log – Tank Manager leads the search: 4.8 stars, unlimited entries and
    - Why: Free entries run out (see requirement 1)
    - Why: You buy the app and pay again (10 of 92 low reviews). Aquarimate costs $9.99. Then it asks for a yearly subscription and for extra storage.
 
+## Something to share
+
+Coral growth sheet. Two dated photos of one coral stand side by side above its water curve. Reef keepers post it in forums and take it to coral swaps.
+
+- Free: One pair of photos, with the app’s name small at the edge.
+- Paid: Every coral, more dates, dosing marks, without the name.
+
+Build this last. It uses only what is already in the app. The app fills it in, and one tap opens the share sheet. Show the finished paid version before anybody pays. Give it the care of a poster: large type, two or three colors, exact alignment. Save it as an image, a PDF or a video, whichever fits.
+
 ## What takes the most time
 
 The import. Each app writes dates, units and names its own way, so ask ten reef keepers for their files first.
@@ -68,6 +77,10 @@ Do not build the payment yet. Leave everything open, and keep in one place which
 ## Name and design
 
 The new app needs its own name, icon and design. Choose a working name and make a simple icon. Do not take names, logos, texts or pictures from the apps mentioned here. They only explain what people miss today.
+
+## Notes for App Review
+
+If the app goes into the App Store, also write app-review.md, in English and at most 150 words. Say what the app does and for whom. Name three things it does that the apps above do not, and the screen where each one is. List only what works. I paste it into the review notes.
 
 ## Before you say it is done
 

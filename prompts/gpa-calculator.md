@@ -38,6 +38,15 @@ In many nursing schools, an overall grade of 85 still fails if your exams averag
 5. Saving on the phone after each entry, with an export to a spreadsheet.
    - Why: Your entries disappear (4 of 165 low reviews). Courses vanish after you close the app or sign in on an iPad.
 
+## Something to share
+
+Lock screen for finals. Every course stands in large type with the score it still needs. Students set it as their lock screen in finals week.
+
+- Free: This term in one style, with the app’s name small at the edge.
+- Paid: The whole program in four color styles, without the name.
+
+Build this last. It uses only what is already in the app. The app fills it in, and one tap opens the share sheet. Show the finished paid version before anybody pays. Give it the care of a poster: large type, two or three colors, exact alignment. Save it as an image, a PDF or a video, whichever fits.
+
 ## What takes the most time
 
 Rounding. Some schools round 76.5 up and others do not, and dropped tests change the weights. Turn ten syllabuses into test cases first.
@@ -67,6 +76,10 @@ Do not build the payment yet. Leave everything open, and keep in one place which
 ## Name and design
 
 The new app needs its own name, icon and design. Choose a working name and make a simple icon. Do not take names, logos, texts or pictures from the apps mentioned here. They only explain what people miss today.
+
+## Notes for App Review
+
+If the app goes into the App Store, also write app-review.md, in English and at most 150 words. Say what the app does and for whom. Name three things it does that the apps above do not, and the screen where each one is. List only what works. I paste it into the review notes.
 
 ## Before you say it is done
 

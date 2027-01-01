@@ -2,7 +2,7 @@
 
 [![Cards of 18 app ideas, each with a price and the number of bad reviews](images/ideas.jpg)](https://appopportunity.com/plans?ref=github)
 
-21 iPhone apps that one person can build in a few weeks. People already use an app for each of them, and complain about it in the App Store.
+20 iPhone apps that one person can build in a few weeks. People already use an app for each of them, and complain about it in the App Store.
 
 ## Free build prompts
 
@@ -16,7 +16,7 @@ Paste one into Claude Code, Cursor or Codex. It says who the app is for, what to
 
 The finished app for the aquarium log: [Brinebook](https://appopportunity.com/app-templates/brinebook?ref=github), with pictures of every screen.
 
-## All 21 ideas
+## All 20 ideas
 
 Each link opens the reviews, the rivals and the first step for free.
 
@@ -34,7 +34,6 @@ Each link opens the reviews, the rivals and the first step for free.
 | **[Health data export](https://appopportunity.com/plans/health-export?ref=github)** | “All I have is a JSON file and I don’t know how to use it.” ★☆☆☆☆<br>Health Auto Export, $6.99 a year | 101 | $4.99 once | 3–5 |
 | **[Cross-stitch progress chart](https://appopportunity.com/plans/cross-stitch-tracker?ref=github)** | “All I really want is a simple picture where I can mark off what I’ve completed.” ★★☆☆☆<br>Markup R-XP, $19.99 a year | 94 | $12.99 once | 4–7 |
 | **[Aquarium log](https://appopportunity.com/plans/aquarium-log?ref=github)** | “If this were a small one time purchase I would bite.” ★☆☆☆☆<br>AquaticLog, $39.99 a year | 92 | $14.99 once | 4–6 |
-| **[Recipe cups to grams](https://appopportunity.com/plans/cups-to-grams?ref=github)** | “It only works on a single ingredient at a time and doesn’t even allow you to enter a recipe” ★☆☆☆☆<br>Kitchen Calculator PRO, $2.99 once | 90 | $2.99 once | 3–4 |
 | **[Stage plot maker](https://appopportunity.com/plans/stage-plot?ref=github)** | “There is more in a band than pianos drums and violins. Where are the guitars?” ★☆☆☆☆<br>Stage Plot Maker, 1.9 stars | 87 | $9.99 once | 4–6 |
 | **[Country day counter](https://appopportunity.com/plans/country-days-tracker?ref=github)** | “It showed dozens of trips that never happened.” ★★☆☆☆<br>Country Days Tracker | 80 | $9.99 once | 4–6 |
 | **[Abacus course](https://appopportunity.com/plans/soroban-trainer?ref=github)** | “I was using the paid version. Suddenly it became the free one, and I could no longer restore it.” ★☆☆☆☆<br>First Steps on the Soroban (そろばん入門), ¥1,000 once | 40 | JP¥1,000 once | 4–6 |
