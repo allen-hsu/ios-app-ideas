@@ -84,7 +84,7 @@ Having to pay. 42% of 41,849 bad App Store reviews are about money, and 17% abou
 
 Reviews with one or two stars of 713 iPhone apps, 2025 and 2026. One review can name several.
 
-[Read the bad reviews of any app](https://appopportunity.com/app-store-reviews?ref=github)
+[All nine complaints, each with a review](https://appopportunity.com/blog/what-people-hate-about-apps?ref=github) · [Read the bad reviews of any app](https://appopportunity.com/app-store-reviews?ref=github)
 
 ## Which abandoned iPhone apps are worth rebuilding?
 
@@ -155,6 +155,26 @@ From 61,025 iPhone apps in 2,002 searches.
 
 [Is it worth making an app in 2027?](https://appopportunity.com/blog/is-it-worth-making-an-app?ref=github)
 
+## How many apps does Apple reject?
+
+23% of submissions: 2,093,244 of 9,100,620 in 2025. Apple later approved 387,087 of them.
+
+| Reason | Submissions in 2025 |
+|---|---:|
+| Performance | 1,354,418 |
+| Legal | 495,673 |
+| Design | 415,532 |
+| Business | 283,820 |
+| Safety | 151,159 |
+
+Source: Apple’s App Store Transparency Report for 2025. One submission can have several reasons.
+
+## How much money do apps make?
+
+Half of all subscription apps earn less than $72 a month one year after their launch. 17.3% reach $1,000 a month within two years, and 4.6% reach $10,000. Source: RevenueCat, State of Subscription Apps 2026.
+
+[App Store statistics for indie developers (2027)](https://appopportunity.com/blog/app-store-statistics?ref=github)
+
 ## Which App Store keywords have little competition?
 
 Search for any of these 17 and at most 6 of the first 25 apps have 1,000 ratings.
@@ -208,6 +228,6 @@ Then ask: “Is there room for a tide clock app?” or “What do people hate ab
 
 ## License
 
-The prompts are yours to use, also for an app that you sell: [MIT](LICENSE). The tables are yours to use with a link to [appopportunity.com](https://appopportunity.com): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The review sentences belong to the people who wrote them in the App Store.
+The prompts are yours to use, also for an app that you sell: [MIT](LICENSE). The tables that we counted are yours to use with a link to [appopportunity.com](https://appopportunity.com): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The review sentences belong to the people who wrote them in the App Store.
 
 US App Store, 31 December 2026.
