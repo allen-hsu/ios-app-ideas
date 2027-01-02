@@ -6,7 +6,7 @@
 
 ## Free build prompts
 
-Paste one into Claude Code, Cursor or Codex. It says who the app is for, what to build first, what to leave out and what to charge.
+Paste one into Claude Code, Codex, Cursor or any other coding agent. It says who the app is for, what to build first, what to leave out and what to charge.
 
 | App | Price to try | Weeks |
 |---|---|---|
@@ -51,11 +51,18 @@ The same table as a file: [ideas.csv](ideas.csv)
 - [Find a free topic](https://appopportunity.com/niches?ref=github): 2,002 US App Store keywords, sorted by how strong the apps are.
 - [Read the bad reviews of any app](https://appopportunity.com/app-store-reviews?ref=github), sorted by complaint.
 
-## In Claude Code or Cursor
+## In your coding agent
 
 ```sh
+# Claude Code
 claude mcp add --transport http app-ideas https://appopportunity.com/mcp
+# Codex
+codex mcp add app-ideas --url https://appopportunity.com/mcp
+# Antigravity
+agy mcp add app-ideas https://appopportunity.com/mcp
 ```
+
+Cursor, VS Code, Claude and ChatGPT: [appopportunity.com/connect](https://appopportunity.com/connect?ref=github)
 
 Then ask: “Is there room for a tide clock app?” or “What do people hate about Flighty?” It is free and needs no account. [More about it](https://github.com/allen-hsu/appopportunity-mcp)
 
