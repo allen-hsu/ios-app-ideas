@@ -16,7 +16,9 @@ Paste one into Claude Code, Codex, Cursor or any other coding agent. It says who
 
 The finished app for the aquarium log: [Brinebook](https://appopportunity.com/app-templates/brinebook?ref=github), with pictures of every screen.
 
-## All 20 ideas
+## What iPhone app should I build in 2027?
+
+Build a small tool that people already use and complain about. A ring sizer takes one person 1–2 weeks, an HTML viewer 2–4 weeks and an aquarium log 4–6 weeks.
 
 Each link opens the reviews, the rivals and the first step for free.
 
@@ -45,6 +47,140 @@ Each link opens the reviews, the rivals and the first step for free.
 
 The same table as a file: [ideas.csv](ideas.csv)
 
+## Which app niches are underserved?
+
+Solo developers already sell an app in each of these 10 niches. For health data export and magic tricks with a phone, none of the first 25 apps in the US App Store has 1,000 ratings.
+
+| Niche | Solo developers | Usual price | App to beat | Apps with 1,000 ratings |
+|---|---:|---|---|---:|
+| Health data export | 8 | $2.99 once | Health Export CSV | 0 of 25 |
+| Magic tricks with a phone | 12 | $5.99 once | DFB X (Digital Force Bag X) | 0 of 25 |
+| HTML file viewer | 4 | Free, with in-app purchases | HTML Viewer : Editor & Creator | 4 of 25 |
+| Tennis score | 6 | $1.99 once | MatchTrack Tennis Score Keeper | 3 of 25 |
+| Pose reference for drawing | 5 | $4.99 once | ArtPose | 6 of 25 |
+| Cups to grams | 7 | $0.99 once | Kitchen Calculator PRO | 1 of 25 |
+| Vibration tester for app makers | 4 | $1.99 once | Haptics - Test Haptic Feedback | 5 of 25 |
+| Drone flying weather | 5 | Free, with in-app purchases | UAV Forecast | 7 of 25 |
+| Coffee brewing journal | 4 | Free, with in-app purchases | Cafeor: 每日咖啡記錄 | 1 of 25 |
+| Coffee drink recipes | 3 | $2.99 once | The Great Coffee App | 6 of 25 |
+
+[14 underserved niches, with the countries where they sell](https://appopportunity.com/blog/underserved-app-niches?ref=github)
+
+## What do people hate about apps?
+
+Having to pay. 42% of 41,849 bad App Store reviews are about money, and 17% about crashes and errors.
+
+| What people write about | Bad reviews |
+|---|---:|
+| Money | 42% |
+| Crashes and errors | 17% |
+| Updates | 10% |
+| Ads | 10% |
+| Login and accounts | 6% |
+| Hard to use | 5% |
+| Support | 4% |
+| Wrong results | 3% |
+| Lost data | 2% |
+
+Reviews with one or two stars of 713 iPhone apps, 2025 and 2026. One review can name several.
+
+[Read the bad reviews of any app](https://appopportunity.com/app-store-reviews?ref=github)
+
+## Which abandoned iPhone apps are worth rebuilding?
+
+Mooch, Roman Dates and Hourly Chime have had no update for 4 to 10 years. One person can rebuild any of these 8 apps.
+
+| App | What it does | Ratings | Last update |
+|---|---|---:|---|
+| [Mooch](https://apps.apple.com/us/app/mooch-beard-mustache-photo-editor-for-men-face/id1178457011) | Tries a beard on your photo | 24,204 | 20 April 2017 |
+| [Tongue Twisters!](https://apps.apple.com/us/app/tongue-twisters/id345105118) | Collects tongue twisters | 8,644 | 15 December 2009 |
+| [Level Up! Yoyo](https://apps.apple.com/us/app/level-up-yoyo-and-skill-toys/id414905488) | Teaches yoyo tricks | 6,664 | 6 April 2023 |
+| [Roman Dates](https://apps.apple.com/us/app/roman-dates/id912520382) | Turns dates into Roman numerals | 1,425 | 5 July 2022 |
+| [Hourly Chime](https://apps.apple.com/us/app/hourly-chime-reminder-every-hour/id1145743229) | Chimes on the hour | 929 | 9 September 2016 |
+| [Cupify](https://apps.apple.com/us/app/cupify/id1060658600) | Turns cups into grams | 829 | 3 September 2018 |
+| [LendPal](https://apps.apple.com/us/app/lendpal-borrow-lend-money-items-to-friends/id894350470) | Notes what you lent and to whom | 658 | 1 October 2014 |
+| [QuickReader](https://apps.apple.com/us/app/quickreader-speed-reading/id333441801) | Trains speed reading | 616 | 16 August 2019 |
+
+We found 1,025 iPhone apps without an update for a year or more. 538 of these have gone three years without one, and 33 ten years.
+
+[More abandoned apps that people still use](https://appopportunity.com/scanners/zombie?ref=github)
+
+## What do indie developers charge?
+
+The median indie iPhone app charges $3.99 a month, $19.99 a year or $29.99 for good.
+
+| You pay for | Median price | Half of the apps charge | Apps |
+|---|---|---|---:|
+| A week | $3.99 | $2.99 to $5.37 | 62 |
+| A month | $3.99 | $2.49 to $7.99 | 147 |
+| A year | $19.99 | $9.99 to $29.99 | 169 |
+| For good | $29.99 | $14.49 to $47.74 | 75 |
+
+From 516 iPhone apps sold under a person’s name, with 1,000 or more ratings, without games.
+
+[Prices by kind of app](https://appopportunity.com/blog/indie-app-revenue-models?ref=github)
+
+## Which App Store category is easiest for a new developer?
+
+Graphics & Design, Entertainment and Navigation. New indie apps hold 30, 27 and 24 of the top 100 paid places there.
+
+| Category | New indie apps in the top 100 paid | All indie apps |
+|---|---:|---:|
+| Graphics & Design | 30 | 61 |
+| Entertainment | 27 | 61 |
+| Navigation | 24 | 49 |
+| Developer Tools | 23 | 61 |
+| Lifestyle | 23 | 51 |
+| Utilities | 22 | 60 |
+| Photo & Video | 21 | 44 |
+| Books | 20 | 41 |
+| Music | 20 | 40 |
+| Food & Drink | 19 | 42 |
+
+[All 22 categories](https://appopportunity.com/blog/easiest-app-store-categories?ref=github)
+
+## How many new apps get ratings?
+
+Of the apps that are one to two years old, 18% have 100 ratings and 7.1% have 1,000.
+
+| Age of the app | 100 ratings | 1,000 ratings |
+|---|---:|---:|
+| 0–3 months | 1.6% | 0.3% |
+| 3–6 months | 3.5% | 1% |
+| 6–12 months | 5.7% | 1.7% |
+| 1–2 years | 18% | 7.1% |
+| 2–4 years | 35% | 16% |
+
+From 61,025 iPhone apps in 2,002 searches.
+
+[Is it worth making an app in 2027?](https://appopportunity.com/blog/is-it-worth-making-an-app?ref=github)
+
+## Which App Store keywords have little competition?
+
+Search for any of these 17 and at most 6 of the first 25 apps have 1,000 ratings.
+
+| Keyword | Apps with 1,000 ratings | Leading app (ratings) |
+|---|---|---|
+| sourdough calculator | 0 of 25 | Loaflo: Sourdough Starter (603) |
+| coffee journal | 1 of 25 | Best Brew Guide: Filtru Coffee (3,817) |
+| latin vocabulary | 1 of 25 | Latin Vocabulary Quiz (493) |
+| debate timer | 1 of 25 | NYCUDL Debate Timer (18) |
+| cross stitch tracker | 2 of 25 | Stitchly: Cross stitch (2,456) |
+| aquarium log | 2 of 25 | Fishi: Aquarium Manager (601) |
+| football playbook | 2 of 25 | Football Playbook Animator (70) |
+| gpa calculator | 3 of 25 | Gradekit: Track Grades & GPA (43,409) |
+| calligraphy practice | 3 of 25 | Calligraphy Master: Cursive (2,494) |
+| ring size measure | 3 of 25 | Ring Sizer - Size Measure App (2,490) |
+| traffic signs | 3 of 25 | Traffic signs US - Road Rules (991) |
+| chinese tones | 3 of 25 | Ka: Learn Chinese Tones (695) |
+| drum rudiments | 3 of 25 | Drummer ITP - Rudiment Trainer (445) |
+| tennis score keeper | 3 of 25 | MatchTrack Tennis Score Keeper (280) |
+| drawing grid | 4 of 25 | DrawinGrid (5,142) |
+| crochet stitches | 5 of 25 | StitchKit - Crochet & Knitting (254) |
+| soap making calculator | 6 of 25 | – |
+
+[2,002 keywords, sorted by how strong the apps are](https://appopportunity.com/niches?ref=github)
+
 ## Your own idea
 
 - [Check it](https://appopportunity.com/check?ref=github): the apps people find for it in the App Store, their worst reviews, and a build prompt made from them.
@@ -72,4 +208,6 @@ Then ask: “Is there room for a tide clock app?” or “What do people hate ab
 
 ## License
 
-The prompts are yours to use, also for an app that you sell: [MIT](LICENSE). The review sentences belong to the people who wrote them in the App Store. Read on 31 December 2026.
+The prompts are yours to use, also for an app that you sell: [MIT](LICENSE). The tables are yours to use with a link to [appopportunity.com](https://appopportunity.com): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The review sentences belong to the people who wrote them in the App Store.
+
+US App Store, 31 December 2026.
